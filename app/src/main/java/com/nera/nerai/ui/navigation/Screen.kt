@@ -1,0 +1,58 @@
+package com.nera.nerai.ui.navigation
+
+sealed class Screen(val route: String) {
+    data object Login : Screen("login")
+    data object Register : Screen("register")
+    data object Home : Screen("home")
+    data object SentryTrace : Screen("sentry_trace")
+    data object ResearchComparison : Screen("research_comparison")
+    data object EvidenceGraph : Screen("evidence_graph")
+    data object ScenarioBrief : Screen("scenario_brief")
+    data object SourceLibrary : Screen("source_library")
+    data object CreateResearch : Screen("create_research")
+    data object ReadinessCalculator : Screen("readiness_calculator")
+    data object SmrExplorer : Screen("smr_explorer")
+    data object EnergySim : Screen("energy_sim")
+    data object RegulatoryChecklist : Screen("regulatory_checklist")
+    data object DiagramInspector : Screen("diagram_inspector")
+    data object LcoeCalculator : Screen("lcoe_calculator")
+    data object HaleuTracker : Screen("haleu_tracker")
+    data object PeerReviewMatrix : Screen("peer_review_matrix")
+    data object Translator : Screen("translator")
+    data object Decommissioning : Screen("decommissioning")
+    data object FaultSimulator : Screen("fault_simulator")
+    data object SafeguardsAssessment : Screen("safeguards_assessment")
+    data object CitationGraph : Screen("citation_graph")
+    data object PatentSearch : Screen("patent_search")
+    data object CoreKinetics : Screen("core_kinetics")
+    data object CacheAnalytics : Screen("cache_analytics")
+    data object GapAnalysis : Screen("gap_analysis")
+    data object AccidentEstimator : Screen("accident_estimator")
+    data object RefuelingScheduler : Screen("refueling_scheduler")
+    data object FinancingTool : Screen("financing_tool")
+    data object PowerPeaking : Screen("power_peaking")
+    data object DiscrepancyResolver : Screen("discrepancy_resolver")
+    data object EncryptedVault : Screen("encrypted_vault")
+    data object ReplayAnalytics : Screen("replay_analytics")
+    data object TokenHeatmap : Screen("token_heatmap")
+    data object Cogeneration : Screen("cogeneration")
+    data object LicensingPredictor : Screen("licensing_predictor")
+    data object Microreactor : Screen("microreactor")
+    data object DecayHeat : Screen("decay_heat")
+    data object SupplyChain : Screen("supply_chain")
+    data object CyberSecurity : Screen("cyber_security")
+    data object LoadFollowing : Screen("load_following")
+    data object DataCenterTool : Screen("data_center_tool")
+    data object SarGenerator : Screen("sar_generator")
+    data object Fnpp : Screen("fnpp")
+    data object Subchannel : Screen("subchannel")
+    data object Transmutation : Screen("transmutation")
+    data object Embrittlement : Screen("embrittlement")
+    data object SessionDiff : Screen("session_diff")
+    data object ResearchDetail : Screen("research_detail/{uuid}") {
+        fun createRoute(uuid: String) = "research_detail/$uuid"
+    }
+    data object ReportDetail : Screen("report_detail/{uuid}") {
+        fun createRoute(uuid: String) = "report_detail/$uuid"
+    }
+}
